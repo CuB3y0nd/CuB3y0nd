@@ -1,6 +1,3 @@
-![hello](https://github.com/CuB3y0nd/CuB3y0nd/assets/91041570/39cb2514-636d-498f-bf5a-103b61e7728c)
-![profile_views](https://komarev.com/ghpvc/?username=CuB3y0nd&style=pixel)
-
 ### :jack_o_lantern: TL;DR
 
 - :test_tube: Role: Retired Pwner & Security Researcher [@RaptX](https://raptx.org/)
@@ -34,3 +31,5 @@
 ![Git](https://img.shields.io/badge/-Git-333333?style=flat-square&logo=git)
 ![Docker](https://img.shields.io/badge/-Docker-333333?style=flat-square&logo=docker)
 ![Qemu](https://img.shields.io/badge/-Qemu-333333?style=flat-square&logo=qemu)
+
+![profile_views](https://komarev.com/ghpvc/?username=CuB3y0nd&style=pixel)
